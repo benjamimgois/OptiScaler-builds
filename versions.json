@@ -10,5 +10,9 @@
   "dlssenabler_stable": {
     "version": "4.9.0",
     "url": "https://github.com/benjamimgois/OptiScaler-builds/releases/download/dlssenabler-stable-4.9.0/DLSS-Enabler-4.9.0-STABLE.zip"
+  },
+  "dlssenabler_edge": {
+    "version": "4.10.0",
+    "url": "https://github.com/benjamimgois/OptiScaler-builds/releases/download/dlssenabler-edge-4.10.0/DLSS-Enabler-4.10.0-EDGE.zip"
   }
 }

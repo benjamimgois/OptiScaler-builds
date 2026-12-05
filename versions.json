@@ -4,8 +4,8 @@
     "url": "https://github.com/benjamimgois/OptiScaler-builds/releases/download/stable-0.9.5/OptiScaler_stable_0.9.5.7z"
   },
   "edge": {
-    "version": "edge-2026.12.03-9e0e8b71",
-    "url": "https://github.com/benjamimgois/OptiScaler-builds/releases/download/edge-2026.12.03-9e0e8b71/optiscaler-edge.7z"
+    "version": "edge-2026.12.05-f20aa6b9",
+    "url": "https://github.com/benjamimgois/OptiScaler-builds/releases/download/edge-2026.12.05-f20aa6b9/optiscaler-edge.7z"
   },
   "dlssenabler_stable": {
     "version": "4.10.0.33",
